@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>cora — commander</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="checkout-body">
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<nav>
+    <a href="index.html" class="nav-logo">cora</a>
+    <ul class="nav-links">
+        <li><a href="index.html">fonctions</a></li>
+        <li><a href="story.html">notre histoire</a></li>
+        <li><a href="design.html">design</a></li>
+        <li><a href="checkout.html" class="active">commander</a></li>
+    </ul>
+</nav>
+
+<main class="checkout-page">
+    <section class="checkout-shell">
+        <form id="checkout-form" class="checkout-panel" data-checkout-form data-base-price="249.99">
+            <div class="checkout-header reveal">
+                <p class="section-kicker">configurateur signature</p>
+                <h1>compose une édition cora à ton image.</h1>
+                <p>produit, teinte, pack, livraison.</p>
+            </div>
+
+            <section class="product-stage reveal reveal-delay-1">
+                <div class="product-visual-shell" data-product-stage data-product="earbuds" data-color="ivory">
+                    <div class="visual-glow"></div>
+                    <div class="visual-product visual-earbuds">
+                        <div class="earbud earbud-left"><span class="earbud-core"></span></div>
+                        <div class="earbud earbud-right"><span class="earbud-core"></span></div>
+                    </div>
+                    <div class="visual-product visual-headset">
+                        <div class="headset-band"></div>
+                        <div class="headset-cup headset-cup-left"><span></span></div>
+                        <div class="headset-cup headset-cup-right"><span></span></div>
+                    </div>
+                </div>
+                <div class="product-stage-copy">
+                    <p class="step-count">aperçu</p>
+                    <h2 data-stage-product>écouteurs cora</h2>
+                    <p data-stage-copy>compact, discret, quotidien.</p>
+                    <div class="stage-pills">
+                        <span class="stage-pill" data-stage-price>249,99 ca$</span>
+                        <span class="stage-pill" data-stage-color-name>ivoire fumée</span>
+                    </div>
+                    <div class="stage-swatches">
+                        <span class="stage-swatch is-active" data-stage-swatch="ivory"></span>
+                        <span class="stage-swatch" data-stage-swatch="prune"></span>
+                        <span class="stage-swatch" data-stage-swatch="amber"></span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="checkout-grid">
+                <section class="step-card reveal reveal-delay-1">
+                    <p class="step-count">01 / produit</p>
+                    <h2 class="step-title">choisis le format.</h2>
+                    <p class="step-copy">deux formats disponibles.</p>
+                    <div class="choice-grid single">
+                        <div>
+                            <input class="option-input" type="radio" name="product" id="product-earbuds" checked data-label="écouteurs cora" data-price="249.99" data-visual="earbuds" data-stage-copy="compact, discret, quotidien."/>
+                            <label class="choice-card media" for="product-earbuds">
+                                <span class="mini-visual mini-earbuds"></span>
+                                <span class="choice-copy">
+                                    <span class="choice-eyebrow">compact</span>
+                                    <strong>écouteurs cora</strong>
+                                    <p>léger, mobile, quotidien.</p>
+                                    <span class="choice-price">249,99 ca$</span>
+                                </span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="product" id="product-headset" data-label="casque cora" data-price="489.99" data-visual="headset" data-stage-copy="ample, enveloppant, studio."/>
+                            <label class="choice-card media" for="product-headset">
+                                <span class="mini-visual mini-headset"></span>
+                                <span class="choice-copy">
+                                    <span class="choice-eyebrow">studio</span>
+                                    <strong>casque cora</strong>
+                                    <p>ample, immersif.</p>
+                                    <span class="choice-price">489,99 ca$</span>
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-card reveal reveal-delay-1">
+                    <p class="step-count">02 / couleur</p>
+                    <h2 class="step-title">choisis la teinte.</h2>
+                    <p class="step-copy">trois options de finition.</p>
+                    <div class="choice-grid">
+                        <div>
+                            <input class="option-input" type="radio" name="color" id="color-ivory" checked data-label="ivoire fumée" data-price="0" data-color="ivory"/>
+                            <label class="choice-card" for="color-ivory">
+                                <span class="color-dot color-ivory"></span>
+                                <strong>ivoire fumée</strong>
+                                <p>douce, intemporelle.</p>
+                                <span class="choice-price">inclus</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="color" id="color-prune" data-label="prune minérale" data-price="18" data-color="prune"/>
+                            <label class="choice-card" for="color-prune">
+                                <span class="color-dot color-prune"></span>
+                                <strong>prune minérale</strong>
+                                <p>profonde, affirmée.</p>
+                                <span class="choice-price">+ 18,00 ca$</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="color" id="color-amber" data-label="ambre satiné" data-price="18" data-color="amber"/>
+                            <label class="choice-card" for="color-amber">
+                                <span class="color-dot color-amber"></span>
+                                <strong>ambre satiné</strong>
+                                <p>chaude, lumineuse.</p>
+                                <span class="choice-price">+ 18,00 ca$</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-card reveal reveal-delay-1">
+                    <p class="step-count">03 / profil</p>
+                    <h2 class="step-title">choisis le profil sonore.</h2>
+                    <p class="step-copy">deux sensations d'écoute.</p>
+                    <div class="choice-grid">
+                        <div>
+                            <input class="option-input" type="radio" name="profile" id="profile-discreet" checked data-label="discret" data-price="0"/>
+                            <label class="choice-card" for="profile-discreet">
+                                <span class="choice-eyebrow">quotidien</span>
+                                <strong>discret</strong>
+                                <p>souple, naturel.</p>
+                                <span class="choice-price">inclus</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="profile" id="profile-studio" data-label="studio" data-price="0"/>
+                            <label class="choice-card" for="profile-studio">
+                                <span class="choice-eyebrow">précis</span>
+                                <strong>studio</strong>
+                                <p>ferme, défini.</p>
+                                <span class="choice-price">inclus</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-card reveal reveal-delay-2">
+                    <p class="step-count">04 / pack</p>
+                    <h2 class="step-title">choisis ton pack.</h2>
+                    <p class="step-copy">trois niveaux d'équipement.</p>
+                    <div class="choice-grid">
+                        <div>
+                            <input class="option-input" type="radio" name="pack" id="pack-essential" checked data-label="pack essentiel" data-price="0"/>
+                            <label class="choice-card" for="pack-essential">
+                                <span class="choice-eyebrow">standard</span>
+                                <strong>essentiel</strong>
+                                <p>câble + 3 tailles embouts.</p>
+                                <span class="choice-price">inclus</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="pack" id="pack-signature" data-label="pack signature" data-price="49"/>
+                            <label class="choice-card" for="pack-signature">
+                                <span class="choice-eyebrow">premium</span>
+                                <strong>signature</strong>
+                                <p>étui textile + embouts assortis.</p>
+                                <span class="choice-price">+ 49,00 ca$</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="pack" id="pack-atelier" data-label="pack atelier" data-price="89"/>
+                            <label class="choice-card" for="pack-atelier">
+                                <span class="choice-eyebrow">édition</span>
+                                <strong>atelier</strong>
+                                <p>tout inclus + boîte collector.</p>
+                                <span class="choice-price">+ 89,00 ca$</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-card reveal reveal-delay-2">
+                    <p class="step-count">05 / gravure</p>
+                    <h2 class="step-title">ajoute une signature discrète.</h2>
+                    <p class="step-copy">optionnelle — à l'intérieur de l'étui.</p>
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="engraving">gravure intérieure</label>
+                            <input id="engraving" name="engraving" type="text" maxlength="18" placeholder="initiales, mot, date" data-engraving-input/>
+                            <small>+ 24,00 ca$</small>
+                        </div>
+                        <div class="field">
+                            <label for="concierge-note">note atelier</label>
+                            <input id="concierge-note" name="concierge-note" type="text" maxlength="40" placeholder="ex. cadeau, date précise"/>
+                            <small>facultatif</small>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="step-card reveal reveal-delay-3">
+                    <p class="step-count">06 / livraison</p>
+                    <h2 class="step-title">choisis la livraison.</h2>
+                    <p class="step-copy">trois options au Canada.</p>
+                    <div class="choice-grid single">
+                        <div>
+                            <input class="option-input" type="radio" name="delivery" id="delivery-standard" checked data-label="livraison premium standard" data-price="0"/>
+                            <label class="choice-card inline" for="delivery-standard">
+                                <div>
+                                    <span class="choice-eyebrow">6 semaines</span>
+                                    <strong>standard</strong>
+                                    <p>après fabrication.</p>
+                                </div>
+                                <span class="choice-price">inclus</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="delivery" id="delivery-express" data-label="express 48h après production" data-price="24"/>
+                            <label class="choice-card inline" for="delivery-express">
+                                <div>
+                                    <span class="choice-eyebrow">48h après prod.</span>
+                                    <strong>express</strong>
+                                    <p>livraison rapide.</p>
+                                </div>
+                                <span class="choice-price">+ 24,00 ca$</span>
+                            </label>
+                        </div>
+                        <div>
+                            <input class="option-input" type="radio" name="delivery" id="delivery-concierge" data-label="remise concierge sur rendez-vous" data-price="39"/>
+                            <label class="choice-card inline" for="delivery-concierge">
+                                <div>
+                                    <span class="choice-eyebrow">sur rendez-vous</span>
+                                    <strong>concierge</strong>
+                                    <p>remise en mains propres.</p>
+                                </div>
+                                <span class="choice-price">+ 39,00 ca$</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </form>
+
+        <aside class="summary-panel reveal reveal-delay-2">
+            <p class="summary-kicker">résumé de commande</p>
+            <h2 class="summary-title">configuration cora</h2>
+            <div class="summary-topline">
+                <div>
+                    <div class="summary-price" data-summary-total>249,99 ca$</div>
+                    <p class="summary-sub" data-summary-build>écouteurs cora — ivoire fumée</p>
+                </div>
+            </div>
+
+            <div class="summary-divider"></div>
+
+            <div class="summary-list">
+                <div class="summary-row">
+                    <div><strong>produit</strong><span data-summary-product>écouteurs cora</span></div>
+                    <div class="summary-value" data-summary-price>249,99 ca$</div>
+                </div>
+                <div class="summary-row">
+                    <div><strong>couleur</strong><span data-summary-color>ivoire fumée</span></div>
+                    <div class="summary-value" data-summary-color-price>inclus</div>
+                </div>
+                <div class="summary-row">
+                    <div><strong>profil</strong><span data-summary-profile>discret</span></div>
+                    <div class="summary-value">inclus</div>
+                </div>
+                <div class="summary-row">
+                    <div><strong>pack</strong><span data-summary-pack>pack essentiel</span></div>
+                    <div class="summary-value" data-summary-pack-price>inclus</div>
+                </div>
+                <div class="summary-row">
+                    <div><strong>gravure</strong><span data-summary-engraving>sans gravure</span></div>
+                    <div class="summary-value" data-summary-engraving-price>inclus</div>
+                </div>
+                <div class="summary-row">
+                    <div><strong>livraison</strong><span data-summary-delivery>livraison premium standard</span></div>
+                    <div class="summary-value" data-summary-delivery-price>inclus</div>
+                </div>
+            </div>
+
+            <div class="summary-total">
+                <strong>total estimé</strong>
+                <span data-summary-total>249,99 ca$</span>
+            </div>
+
+            <div class="summary-actions">
+                <button type="button" class="btn btn-primary"><span>continuer vers le paiement →</span></button>
+                <p class="summary-note">adresse et paiement à l'étape suivante.</p>
+            </div>
+        </aside>
+    </section>
+
+    <section class="checkout-note">
+        <article class="checkout-note-card reveal reveal-delay-1">
+            <strong>30 jours</strong>
+            <p>essai satisfait ou remboursé — sans conditions.</p>
+        </article>
+        <article class="checkout-note-card reveal reveal-delay-2">
+            <strong>support concierge</strong>
+            <p>un interlocuteur dédié de la commande à la livraison.</p>
+        </article>
+        <article class="checkout-note-card reveal reveal-delay-3">
+            <strong>série limitée</strong>
+            <p>première fabrication : quantités volontairement restreintes.</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-top">
+        <div>
+            <div class="footer-logo">cora</div>
+            <p class="footer-brand-desc">des écouteurs pensés pour ta vie — pas contre elle. montréal, 2025.</p>
+        </div>
+        <div class="footer-col">
+            <h4>navigation</h4>
+            <ul>
+                <li><a href="index.html">fonctions</a></li>
+                <li><a href="story.html">notre histoire</a></li>
+                <li><a href="design.html">design</a></li>
+                <li><a href="checkout.html">commander</a></li>
+                <li><a href="index.html#contact">contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>légal</h4>
+            <ul>
+                <li><a href="legal.html#privacy">politique de confidentialité</a></li>
+                <li><a href="legal.html#cgv">conditions générales de vente</a></li>
+                <li><a href="legal.html#mentions">mentions légales</a></li>
+                <li><a href="legal.html#cookies">cookies</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p class="footer-copy">© 2025 cora audio inc. tous droits réservés. à partir de 249,99 ca$. fait à montréal.</p>
+        <div class="footer-legal">
+            <a href="legal.html#privacy">confidentialité</a>
+            <a href="legal.html#cgv">CGV</a>
+            <a href="legal.html#mentions">mentions légales</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
